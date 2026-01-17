@@ -1,0 +1,20 @@
+- type: entity
+  id: FoodSloika
+  parent: FoodInjectableBase
+  abstract: true
+  description: A delicious sloika.
+  components:
+  - type: FlavorProfile
+    flavors:
+      - cherry
+  - type: Sprite
+    sprite: _LP/Objects/Consumable/Food/Baked/sloika.rsi
+    state: sloika
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 7
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 5
+        
